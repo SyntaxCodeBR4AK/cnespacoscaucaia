@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CN Espaço de Festas • Vila Casé</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', system_ui, sans-serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.85)), 
+                        url('https://images.unsplash.com/photo-1519741497674-611027288377?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.9s cubic-bezier(0.25, 0.1, 0.25, 1);
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .scale-in {
+            opacity: 0;
+            transform: scale(0.9);
+            transition: all 0.9s cubic-bezier(0.25, 0.1, 0.25, 1);
+        }
+        .scale-in.visible {
+            opacity: 1;
+            transform: scale(1);
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-white">
+
+    <!-- NAV -->
+    <nav class="fixed top-0 w-full bg-black/95 backdrop-blur-md z-50 border-b border-amber-500">
+        <div class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <img src="cn-logo.png" alt="CN Espaço de Festas" class="h-14 w-auto">
+            </div>
+
+            <div class="hidden md:flex gap-10 text-lg font-medium">
+                <a href="#sobre" class="hover:text-amber-300 transition">Sobre</a>
+                <a href="#espaco" class="hover:text-amber-300 transition">O Espaço</a>
+                <a href="#contato" class="hover:text-amber-300 transition">Contato</a>
+            </div>
+
+            <a href="https://wa.me/5585989016093" target="_blank" class="bg-amber-400 hover:bg-amber-300 text-black px-8 py-3 rounded-2xl font-bold transition">
+                Reservar Agora
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg h-screen flex items-center text-center">
+        <div class="max-w-5xl mx-auto px-6 fade-in">
+            <h1 class="text-6xl md:text-7xl font-black mb-6">CN ESPAÇO DE FESTAS</h1>
+            <p class="text-3xl text-amber-300 font-light mb-10">O lugar perfeito para celebrar momentos inesquecíveis</p>
+            <a href="https://wa.me/5585989016093" target="_blank" class="bg-amber-400 hover:bg-amber-300 text-black px-12 py-6 rounded-3xl font-bold text-xl transition">FAZER RESERVA</a>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="py-24 bg-zinc-900">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-5xl font-black mb-8 fade-in">O mais novo espaço de festas da Vila Casé</h2>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto fade-in">Ambiente moderno, acolhedor e completo para você realizar seu evento com qualidade e conforto.</p>
+        </div>
+    </section>
+
+    <!-- ESPAÇO -->
+    <section id="espaco" class="py-20 bg-black">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-5xl font-black text-center mb-16 fade-in">Conheça o Espaço</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="rounded-3xl overflow-hidden fade-in">
+                    <img src="espacoo.png" class="w-full rounded-3xl">
+                </div>
+                <div class="space-y-8 fade-in">
+                    <div>
+                        <h3 class="text-3xl font-semibold mb-6 text-amber-300">Estrutura Completa</h3>
+                        <ul class="space-y-4 text-lg text-gray-300">
+                            <li>✓ Área coberta e descoberta</li>
+                            <li>✓ Piscina</li>
+                            <li>✓ Cozinha equipada</li>
+                            <li>✓ Iluminação e som profissionais</li>
+                            <li>✓ Banheiros modernos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="py-24 bg-zinc-900">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-5xl font-black mb-8 fade-in">Faça sua Reserva</h2>
+            <div class="flex flex-col md:flex-row gap-6 justify-center">
+                <a href="https://wa.me/5585989016093" target="_blank" class="flex-1 max-w-xs bg-green-600 hover:bg-green-500 py-6 rounded-3xl font-bold text-xl flex items-center justify-center gap-4 transition fade-in">
+                    <i class="fab fa-whatsapp text-4xl"></i>
+                    <div>(85) 98901-6093</div>
+                </a>
+                <a href="https://wa.me/5585921487156" target="_blank" class="flex-1 max-w-xs bg-green-600 hover:bg-green-500 py-6 rounded-3xl font-bold text-xl flex items-center justify-center gap-4 transition fade-in">
+                    <i class="fab fa-whatsapp text-4xl"></i>
+                    <div>(85) 92148-7156</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-16 border-t border-amber-500">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <div class="flex justify-center mb-6">
+                <img src="cn-logo.png" alt="CN Espaço de Festas" class="h-20 w-auto">
+            </div>
+            <p class="text-4xl font-black text-amber-300">CN ESPAÇO DE FESTAS</p>
+            <p class="text-gray-400">Vila Casé • Caucaia - CE</p>
+            <p class="text-sm text-gray-500 mt-12">© 2026 CN Espaço de Festas</p>
+        </div>
+    </footer>
+
+    <script>
+        // Animações ao rolar a página
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.15,
+            rootMargin: "0px 0px -50px 0px"
+        });
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
